@@ -1,0 +1,5 @@
+# PDF review extracts
+page*.jpg
+
+# macOS
+.DS_Store

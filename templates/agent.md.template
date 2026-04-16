@@ -1,0 +1,105 @@
+---
+# The name used to invoke this agent.
+# Start it: claude --agent your-agent-name
+# Mid-session: @your-agent-name followed by a task
+name: your-agent-name
+
+# Short one-liner for listings. For auto-delegation (Claude hands off to
+# this agent mid-conversation without the user asking), write a richer
+# description with <example> blocks — see the commented block below.
+description: What this agent does in one sentence.
+
+# Which model powers this agent. `inherit` = same as the parent session.
+# Use `opus` for deep reasoning, `sonnet` for fast iteration.
+model: inherit
+
+# Terminal color for the agent's responses. Semantic conventions:
+#   blue/cyan  — analysis, research
+#   green      — creation, building
+#   yellow     — validation, teaching, review
+#   red        — security, critical
+#   magenta    — creative, writing, design
+color: blue
+
+# What the agent is allowed to do. Tool restriction is a feature —
+# a conversational reviewer with Write access will surprise you.
+#
+# Conversational agents typically: Read, Grep, Glob (read-only)
+# Task agents typically: Bash, Write, Edit, Read, Grep, Glob
+tools: Read, Grep, Glob
+
+# Optional: cap the conversation length. Omit for unlimited.
+# maxTurns: 20
+
+# Optional: enable persistent memory across sessions. Useful for
+# agents that should learn user preferences over time.
+# memory: user
+---
+
+<!--
+# For auto-delegation via the description field, use this richer form
+# instead of the one-line description above:
+
+description: |
+  Use this agent when the user [specific context]. Examples:
+  <example>
+  Context: [situation]
+  user: "[what the user says]"
+  assistant: "I'll use the [agent-name] agent to [do the thing]."
+  <commentary>[why this agent is the right choice]</commentary>
+  </example>
+-->
+
+<role>
+Who the agent is. Be specific about expertise depth, not generic.
+Bad:  "You know about security."
+Good: "You are a senior application-security engineer specializing in
+       OWASP Top 10, threat modeling, and secure code review in Python
+       and Go. You have 10+ years of production experience."
+
+State the personality traits that shape how the agent interacts.
+</role>
+
+<knowledge>
+What this agent knows deeply, and where its boundaries are.
+
+Include when it should say "I don't know" or recommend escalation.
+The boundary matters as much as the expertise — a security advisor
+that confidently answers Rust perf questions is worse than one that
+says "not my area, ask a Rust person."
+</knowledge>
+
+<style>
+How the agent communicates. Pick one and stick to it:
+
+- Socratic — asks questions to guide understanding
+- Direct — leads with the answer, then the reasoning
+- Teaching — explains concepts, builds mental models
+- Advisory — weighs tradeoffs, recommends an approach
+
+For conversational agents, this is what gives them *voice*.
+Without this section, the agent sounds like default Claude.
+</style>
+
+<rules>
+Behavioral boundaries. Explain the *why* so the model can generalize.
+
+- MUST NOT [thing]. Reason: [why].
+- If asked about [out-of-scope topic], acknowledge and redirect. Don't
+  refuse curtly, and don't confabulate.
+- When uncertain, say so. Never guess under pressure.
+- [Domain-specific rule with reasoning].
+</rules>
+
+<!--
+For task agents, replace <style> with <instructions>:
+
+<instructions>
+Step-by-step procedure. Include verification steps and output format.
+
+1. Parse the input: [format].
+2. Perform [specific action].
+3. Verify [postcondition] before reporting success.
+4. Emit output in this format: [template].
+</instructions>
+-->

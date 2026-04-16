@@ -1,0 +1,81 @@
+---
+# The name Claude uses to refer to this skill. Lowercase, hyphenated.
+# Example: "tf-helper", "incident-postmortem", "pr-summarizer"
+name: your-skill-name
+
+# The description is the primary triggering mechanism. Claude reads this
+# (not the body) to decide whether to pull your skill in on a given turn.
+#
+# Be pushy, not polite. "Use whenever the user mentions X, Y, Z — even
+# if they don't explicitly ask for a skill" outperforms "Helps with X."
+#
+# Cover the user's likely phrasings. Real users don't say "please invoke
+# the terraform-helper skill" — they say "hey can you look at this tf file"
+# or "what's our tagging convention again?"
+#
+# 1-3 sentences typical. Longer is fine if earned.
+description: >-
+  What this skill does, followed by explicit trigger contexts.
+  Use whenever the user mentions [keywords, phrases, concepts] — even if
+  they don't explicitly ask for [skill name]. Also use when [edge case].
+
+# Optional: restrict which tools the skill can invoke. Omit to inherit.
+# allowed-tools: Read, Grep, Glob
+---
+
+# Your Skill Name
+
+One-paragraph hook: what problem does this skill solve and who is it for.
+Don't make the model infer the context from the rules.
+
+## When to use this skill
+
+Explicit trigger list, repeated from the description. Belt-and-suspenders
+— the description gets the skill loaded, this section keeps the model
+oriented once the body is in context.
+
+- The user asks about X
+- A file matching pattern Y is in the working directory
+- The word "deploy" shows up near the word "prod"
+
+## How to [do the thing]
+
+Walk the model through the procedure. Imperative voice. Short steps.
+
+1. Do the first thing. Explain *why* so the model can generalize.
+2. Do the next thing. If there's a gotcha, flag it.
+3. Verify the outcome before claiming done.
+
+**Non-obvious constraint:** if there's a reason step 2 looks weird,
+say it. Future-you will not remember.
+
+## Output format
+
+If the skill produces a specific output (a file, a report, a commit
+message), show the template inline:
+
+```
+# [Title]
+## Summary
+## Details
+```
+
+## Common failure modes
+
+- If [X], the model tends to [Y]. Do [Z] instead.
+- Don't [common anti-pattern]. Reason: [why].
+
+## Bundled resources
+
+Point to files the model should load as needed. Don't paste their
+contents into this file — keep the SKILL.md under ~500 lines and let
+progressive disclosure do the work.
+
+- `references/detailed-reference.md` — read when the user asks about X
+- `scripts/do-the-thing.sh` — run when [condition]; no need to read the
+  code, just invoke it
+
+## Why this skill exists
+
+Optional but useful. When the rules don't cover a case, the model can
+fall back to the spirit of the skill if you explain the spirit here.
