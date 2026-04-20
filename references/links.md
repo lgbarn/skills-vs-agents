@@ -64,8 +64,8 @@ audience.
 - [Marp](https://marp.app) — markdown slide authoring.
 - [Marp CLI](https://github.com/marp-team/marp-cli) — export slides to
   PDF: `marp context-matters.md -o context-matters.pdf`.
-- [OBS](https://obsproject.com) — recommended for recording the backup
-  MP4 and the final talk.
+- [OBS](https://obsproject.com) — recommended if you need to record the
+  talk itself for later distribution.
 
 ## This repo
 

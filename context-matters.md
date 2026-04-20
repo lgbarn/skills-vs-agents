@@ -372,7 +372,7 @@ team-specific conventions.
 
 **Plan:** `/skill-creator` → draft SKILL.md → drop a reference file → fresh session → watch it trigger → **the seam**.
 
-**Fallbacks ready:** paste buffer, backup directory, MP4.
+**Fallbacks ready:** paste buffer, backup directory, static screenshots.
 
 ---
 

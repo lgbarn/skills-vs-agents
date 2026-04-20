@@ -4,5 +4,8 @@ page*.jpg
 # macOS
 .DS_Store
 
+# Office / Keynote lock files
+~$*
+
 # Rendered slide export bundles (keep PNGs, ignore zips)
 pictures/*.zip
