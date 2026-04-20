@@ -1,0 +1,84 @@
+<svg viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg">
+  <!-- Ground -->
+  <rect x="0" y="640" width="500" height="30" fill="#e6f0fa"/>
+  <!-- Walkway pavers leading to door -->
+  <rect x="235" y="645" width="30" height="12" fill="#aac8e8"/>
+  <rect x="235" y="662" width="30" height="12" fill="#aac8e8"/>
+
+  <!-- Chimney -->
+  <rect x="340" y="140" width="32" height="75" fill="#0066cc" stroke="#003d7a" stroke-width="2"/>
+  <rect x="337" y="135" width="38" height="10" fill="#003d7a"/>
+  <!-- Smoke puffs -->
+  <circle cx="360" cy="115" r="8" fill="#e6f0fa" opacity="0.8"/>
+  <circle cx="370" cy="95" r="10" fill="#e6f0fa" opacity="0.6"/>
+  <circle cx="385" cy="75" r="12" fill="#e6f0fa" opacity="0.4"/>
+
+  <!-- Roof -->
+  <polygon points="60,285 250,115 440,285" fill="#dbeafc" stroke="#0066cc" stroke-width="3"/>
+  <!-- Roof shingle rows -->
+  <line x1="90" y1="265" x2="410" y2="265" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+  <line x1="115" y1="240" x2="385" y2="240" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+  <line x1="140" y1="215" x2="360" y2="215" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+  <line x1="165" y1="190" x2="335" y2="190" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+  <line x1="190" y1="165" x2="310" y2="165" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+  <line x1="215" y1="140" x2="285" y2="140" stroke="#0066cc" stroke-width="1.5" opacity="0.35"/>
+
+  <!-- Attic (Plugin) dormer window -->
+  <rect x="205" y="215" width="90" height="55" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="250" y1="215" x2="250" y2="270" stroke="#0066cc" stroke-width="2"/>
+  <line x1="205" y1="242" x2="295" y2="242" stroke="#0066cc" stroke-width="2"/>
+
+  <!-- House body -->
+  <rect x="90" y="285" width="320" height="360" fill="#fff" stroke="#0066cc" stroke-width="3"/>
+  <!-- Floor dividers -->
+  <line x1="90" y1="405" x2="410" y2="405" stroke="#0066cc" stroke-width="2"/>
+  <line x1="90" y1="520" x2="410" y2="520" stroke="#0066cc" stroke-width="2"/>
+
+  <!-- Top floor (Plugin) windows -->
+  <rect x="125" y="320" width="90" height="65" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="170" y1="320" x2="170" y2="385" stroke="#0066cc" stroke-width="2"/>
+  <line x1="125" y1="352" x2="215" y2="352" stroke="#0066cc" stroke-width="2"/>
+  <!-- Window box -->
+  <rect x="120" y="383" width="100" height="8" fill="#0066cc"/>
+
+  <rect x="285" y="320" width="90" height="65" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="330" y1="320" x2="330" y2="385" stroke="#0066cc" stroke-width="2"/>
+  <line x1="285" y1="352" x2="375" y2="352" stroke="#0066cc" stroke-width="2"/>
+  <rect x="280" y="383" width="100" height="8" fill="#0066cc"/>
+
+  <!-- Middle floor (Project) windows -->
+  <rect x="125" y="435" width="90" height="65" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="170" y1="435" x2="170" y2="500" stroke="#0066cc" stroke-width="2"/>
+  <line x1="125" y1="467" x2="215" y2="467" stroke="#0066cc" stroke-width="2"/>
+  <rect x="120" y="498" width="100" height="8" fill="#0066cc"/>
+
+  <rect x="285" y="435" width="90" height="65" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="330" y1="435" x2="330" y2="500" stroke="#0066cc" stroke-width="2"/>
+  <line x1="285" y1="467" x2="375" y2="467" stroke="#0066cc" stroke-width="2"/>
+  <rect x="280" y="498" width="100" height="8" fill="#0066cc"/>
+
+  <!-- Ground floor door (Personal) -->
+  <rect x="220" y="540" width="60" height="105" fill="#0066cc" stroke="#003d7a" stroke-width="2"/>
+  <!-- Door panels -->
+  <rect x="228" y="548" width="44" height="40" rx="2" fill="#003d7a"/>
+  <rect x="228" y="598" width="44" height="40" rx="2" fill="#003d7a"/>
+  <!-- Doorknob -->
+  <circle cx="270" cy="592" r="3.5" fill="#ffcc33"/>
+  <!-- Door step -->
+  <rect x="212" y="640" width="76" height="7" fill="#aac8e8"/>
+
+  <!-- Ground floor side windows -->
+  <rect x="130" y="555" width="70" height="60" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="165" y1="555" x2="165" y2="615" stroke="#0066cc" stroke-width="2"/>
+  <line x1="130" y1="585" x2="200" y2="585" stroke="#0066cc" stroke-width="2"/>
+  <rect x="125" y="613" width="80" height="8" fill="#0066cc"/>
+
+  <rect x="300" y="555" width="70" height="60" rx="3" fill="#82b6e8" stroke="#0066cc" stroke-width="2.5"/>
+  <line x1="335" y1="555" x2="335" y2="615" stroke="#0066cc" stroke-width="2"/>
+  <line x1="300" y1="585" x2="370" y2="585" stroke="#0066cc" stroke-width="2"/>
+  <rect x="295" y="613" width="80" height="8" fill="#0066cc"/>
+
+  <!-- Little tree -->
+  <rect x="45" y="610" width="6" height="32" fill="#0066cc" opacity="0.5"/>
+  <circle cx="48" cy="605" r="20" fill="#0066cc" opacity="0.35"/>
+</svg>

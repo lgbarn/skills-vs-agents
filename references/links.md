@@ -5,14 +5,22 @@ audience.
 
 ## The two tools the talk is built on
 
-- **[skill-creator](https://github.com/anthropics/skills)** — Anthropic's
-  skill for creating skills. Test → review → iterate loop, description
-  optimization, eval viewer. The workflow used during the live demo.
-- **[agent-creator](https://github.com/lgbarn/agent-creator)** — Plugin
-  for building, testing, and iterating on custom agents. Trigger eval,
-  behavior grading, automated improvement loop.
+- **[skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator)** —
+  Anthropic's skill for creating skills. Test → review → iterate loop,
+  description optimization, eval viewer. The workflow used during the
+  live demo. Lives inside the [`anthropics/skills`](https://github.com/anthropics/skills)
+  repo. *Claude Code / Claude.ai feature — not shipped by other vendors
+  out of the box.*
+- **[agent-creator](https://github.com/lgbarn/agent-creator)** — Claude
+  Code plugin for building, testing, and iterating on custom agents.
+  Covers the design → test → iterate loop, trigger evals, behavioral
+  assertions graded by an LLM judge, and an automated prompt-rewrite
+  loop with extended thinking.
 
-## Claude Code docs
+  Install: `claude plugin marketplace add lgbarn/agent-creator` then
+  `claude plugin install agent-creator@agent-creator`.
+
+## Anthropic documentation & writing
 
 - [Claude Code documentation](https://docs.claude.com/en/docs/claude-code)
 - [Skills overview](https://docs.claude.com/en/docs/agents-and-tools/agent-skills)
@@ -20,6 +28,18 @@ audience.
 - [Slash commands](https://docs.claude.com/en/docs/claude-code/slash-commands)
 - [Hooks](https://docs.claude.com/en/docs/claude-code/hooks)
 - [MCP servers](https://docs.claude.com/en/docs/claude-code/mcp)
+- [Skills API Quickstart](https://docs.claude.com/en/api/skills-guide#creating-a-skill)
+- Engineering blog — [*Equipping agents for the real world with Agent Skills*](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
+- Support — [What are skills?](https://support.claude.com/en/articles/12512176-what-are-skills) ·
+  [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) ·
+  [Creating custom skills](https://support.claude.com/en/articles/12512198-creating-custom-skills)
+
+## The standard (vendor-neutral)
+
+- **[agentskills.io](https://agentskills.io)** — the Agent Skills
+  standard. Skills originated at Anthropic; the spec is now adopted
+  by other GAI vendors. Start here if you're curious how portable
+  the patterns in this talk are.
 
 ## Skill and agent ecosystems
 

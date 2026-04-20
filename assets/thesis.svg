@@ -1,0 +1,57 @@
+<svg viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg">
+  <!-- TOP HALF — SKILL: one conversation absorbing knowledge -->
+
+  <!-- Outside knowledge particles, left -->
+  <circle cx="50" cy="90" r="9" fill="#0066cc" opacity="0.3"/>
+  <circle cx="80" cy="150" r="9" fill="#0066cc" opacity="0.5"/>
+  <circle cx="55" cy="210" r="9" fill="#0066cc" opacity="0.3"/>
+  <!-- Outside knowledge particles, right -->
+  <circle cx="450" cy="90" r="9" fill="#0066cc" opacity="0.3"/>
+  <circle cx="420" cy="150" r="9" fill="#0066cc" opacity="0.5"/>
+  <circle cx="445" cy="210" r="9" fill="#0066cc" opacity="0.3"/>
+
+  <!-- Inbound arrows -->
+  <path d="M 95 150 L 140 150" stroke="#0066cc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <polygon points="145,150 132,143 132,157" fill="#0066cc"/>
+  <path d="M 405 150 L 360 150" stroke="#0066cc" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <polygon points="355,150 368,143 368,157" fill="#0066cc"/>
+
+  <!-- Central Skill bubble -->
+  <rect x="150" y="85" width="200" height="140" rx="22" fill="#dbeafc" stroke="#0066cc" stroke-width="3"/>
+  <path d="M 195 225 L 180 258 L 225 225 Z" fill="#dbeafc" stroke="#0066cc" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Knowledge accumulated inside -->
+  <circle cx="190" cy="125" r="8" fill="#0066cc"/>
+  <circle cx="230" cy="160" r="8" fill="#0066cc"/>
+  <circle cx="275" cy="125" r="8" fill="#0066cc"/>
+  <circle cx="315" cy="170" r="8" fill="#0066cc"/>
+  <circle cx="210" cy="190" r="8" fill="#0066cc"/>
+  <circle cx="275" cy="200" r="8" fill="#0066cc"/>
+
+  <!-- DIVIDER -->
+  <line x1="80" y1="360" x2="420" y2="360" stroke="#cfd8e3" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- BOTTOM HALF — AGENT: two distinct entities, handoff -->
+
+  <!-- Your bubble (light) -->
+  <rect x="50" y="430" width="160" height="130" rx="20" fill="#dbeafc" stroke="#0066cc" stroke-width="3"/>
+  <path d="M 90 560 L 78 590 L 120 560 Z" fill="#dbeafc" stroke="#0066cc" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Content markers in your bubble -->
+  <rect x="72" y="465" width="110" height="8" rx="4" fill="#0066cc" opacity="0.6"/>
+  <rect x="72" y="485" width="80" height="8" rx="4" fill="#0066cc" opacity="0.4"/>
+  <rect x="72" y="505" width="100" height="8" rx="4" fill="#0066cc" opacity="0.5"/>
+
+  <!-- Handoff arrow -->
+  <path d="M 215 495 L 290 495" stroke="#0066cc" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <polygon points="297,495 282,486 282,504" fill="#0066cc"/>
+
+  <!-- Different Claude bubble (solid) -->
+  <rect x="295" y="430" width="160" height="130" rx="20" fill="#0066cc"/>
+  <path d="M 415 560 L 427 590 L 385 560 Z" fill="#0066cc" stroke-linejoin="round"/>
+  <!-- Distinct content inside: three dots suggesting a different voice -->
+  <circle cx="330" cy="475" r="7" fill="#fff"/>
+  <circle cx="375" cy="475" r="7" fill="#fff"/>
+  <circle cx="420" cy="475" r="7" fill="#fff"/>
+  <rect x="320" y="510" width="115" height="8" rx="4" fill="#fff" opacity="0.9"/>
+  <rect x="320" y="530" width="80" height="8" rx="4" fill="#fff" opacity="0.7"/>
+</svg>

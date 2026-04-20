@@ -73,6 +73,8 @@ footer: 'Skills vs. Agents — Context matters'
 <!-- _paginate: false -->
 <!-- _footer: '' -->
 
+![bg right:40%](assets/cover.jpg)
+
 <div class="kicker">Internal tech talk</div>
 
 # Skills vs. Agents
@@ -87,11 +89,13 @@ Luther Barnum · PSD Solution Execution · Monday, April 20, 2026
 <!-- _class: lead -->
 <!-- _footer: '' -->
 
+![bg right:35%](assets/hook.jpg)
+
 # Hook: same question, three answers
 
 - Vanilla Claude answers a Terraform module question
-- Claude + `tf-helper` skill answers the same question
-- `tf-reviewer` agent refuses to answer and asks you questions back
+- Claude + `tf-helper` **skill** answers the same question
+- `tf-reviewer` **agent** refuses to answer and asks you questions back
 
 <br>
 
@@ -99,10 +103,14 @@ Luther Barnum · PSD Solution Execution · Monday, April 20, 2026
 
 ---
 
+![bg right:32%](assets/thesis.svg)
+
 # The thesis
 
 > **Skill** = knowledge Claude pulls into *your* conversation.
 > **Agent** = a *different* Claude you hand the work to.
+
+*Not Claude-only:* Anthropic introduced this pattern; the major GAI vendors now support it too.
 
 **Skill or agent — any "yes" flips to Agent:**
 
@@ -114,6 +122,8 @@ Luther Barnum · PSD Solution Execution · Monday, April 20, 2026
 ---
 
 <!-- _class: lead -->
+
+![bg right:40%](assets/part1.jpg)
 
 <div class="kicker">Part 1 · 10 min</div>
 
@@ -230,6 +240,8 @@ The disambiguation that fixes 80% of "where does this go?" questions.
 
 <!-- _class: lead -->
 
+![bg right:35%](assets/part2.svg)
+
 <div class="kicker">Part 2 · 15 min</div>
 
 # Making skills
@@ -331,9 +343,11 @@ lazy-loaded references beat light skills that cram everything inline.
 - **Review outputs** — look at the *transcripts*, not just the final answer
 - **Rewrite** — generalize from feedback; cut what isn't pulling weight
 
-`skill-creator` bundles scripts for this. Use them.
+Anthropic's `skill-creator` (Claude Code) bundles scripts for this. Use them. *Other vendors don't ship an equivalent out of the box — the loop still applies; the tooling is yours to build.*
 
 ---
+
+![bg right:35%](assets/house.svg)
 
 # Where skills live
 
@@ -349,6 +363,8 @@ team-specific conventions.
 ---
 
 <!-- _class: lead -->
+
+![bg right:35%](assets/part3.svg)
 
 <div class="kicker">Part 3 · 12 min · LIVE</div>
 
@@ -409,6 +425,8 @@ tools: Read, Grep, Glob
 ---
 
 <!-- _class: lead -->
+
+![bg right:35%](assets/part4.jpg)
 
 <div class="kicker">Part 4 · 13 min</div>
 
@@ -570,6 +588,8 @@ Same mindset as `skill-creator`. Same craft.
 
 <!-- _class: lead -->
 
+![bg right:35%](assets/part5.svg)
+
 <div class="kicker">Part 5 · 3 min</div>
 
 # Decision-tree redux
@@ -608,26 +628,13 @@ Now you know what changed. Not the model. Not the prompt. The context.
 - `templates/` — annotated starters for skills and agents
 - `examples/` — `tf-helper`, `tf-reviewer`, `tf-plan-reviewer`
 - `decision-tree.pdf` — pocket reference
-- `references/links.md` — skill-creator, agent-creator, docs
+- `references/links.md` — full link list
+
+**Go deeper on your own:**
+
+- `skill-creator` — [github.com/anthropics/skills](https://github.com/anthropics/skills/tree/main/skills/skill-creator)
+- `agent-creator` — [github.com/lgbarn/agent-creator](https://github.com/lgbarn/agent-creator)
+- Agent Skills standard (vendor-neutral) — [agentskills.io](https://agentskills.io)
+- Anthropic engineering — [*Equipping agents for the real world with Agent Skills*](https://anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 
 **Take what's useful.**
-
----
-
-<!-- _class: lead -->
-<!-- _paginate: false -->
-<!-- _footer: '' -->
-
-# Skills vs. Agents
-
-> **Skill** = knowledge into your conversation.
-> **Agent** = a different Claude.
-
-**Skill or agent?**
-
-1. Distinct voice / persona? → **Agent**
-2. Fresh, isolated context? → **Agent**
-3. Constrained tools? → **Agent**
-4. Otherwise → **Skill**
-
-`presentation/`
